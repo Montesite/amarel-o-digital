@@ -9,6 +9,7 @@ const History = () => {
         backgroundImage: `url(${historyBg})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
+        backgroundAttachment: "fixed",
       }}
     >
       <div className="absolute inset-0 bg-background/90" />
