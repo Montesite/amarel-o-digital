@@ -1,5 +1,4 @@
 import historyBg from "@/assets/history-bg.jpg";
-import deliveryImg from "@/assets/delivery.jpg";
 import ScrollReveal from "./ScrollReveal";
 import AnimatedCounter from "./AnimatedCounter";
 
@@ -80,27 +79,9 @@ const History = () => {
             </ScrollReveal>
           </div>
 
-          <div className="space-y-8 lg:space-y-10">
-            {/* Delivery image */}
-            <ScrollReveal direction="right" delay={0.2}>
-              <div className="relative overflow-hidden rounded-lg shadow-xl group">
-                <img
-                  src={deliveryImg}
-                  alt="Entrega de materiais de construção"
-                  className="w-full h-48 sm:h-56 md:h-64 object-cover group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-secondary/70 to-transparent" />
-                <div className="absolute bottom-4 left-4 sm:bottom-6 sm:left-6">
-                  <span className="bg-primary text-primary-foreground px-3 py-1 rounded-sm text-xs sm:text-sm font-semibold">
-                    Logística ágil
-                  </span>
-                </div>
-              </div>
-            </ScrollReveal>
-
-            {/* Timeline */}
-            <ScrollReveal direction="right" delay={0.3}>
-              <div className="bg-secondary/80 backdrop-blur-sm rounded-lg p-6 sm:p-8 md:p-10 glow-gold">
+          <ScrollReveal direction="right" delay={0.3}>
+            <div className="relative">
+              <div className="bg-secondary/80 backdrop-blur-sm rounded-lg p-6 sm:p-8 md:p-10 lg:p-14 glow-gold">
                 <div className="space-y-6 sm:space-y-8">
                   {[
                     { year: "2020", text: "Fundação da empresa durante a pandemia" },
@@ -123,8 +104,8 @@ const History = () => {
                   ))}
                 </div>
               </div>
-            </ScrollReveal>
-          </div>
+            </div>
+          </ScrollReveal>
         </div>
       </div>
     </section>
