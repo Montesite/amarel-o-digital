@@ -7,7 +7,6 @@ const navLinks = [
   { label: "Sobre", href: "#sobre" },
   { label: "Diferenciais", href: "#diferenciais" },
   { label: "História", href: "#historia" },
-  { label: "Contato", href: "#contato" },
 ];
 
 const Header = () => {
@@ -35,7 +34,7 @@ const Header = () => {
 
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8" aria-label="Navegação principal">
-          {navLinks.map((link) => (
+        {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
@@ -44,14 +43,6 @@ const Header = () => {
               {link.label}
             </a>
           ))}
-          <a
-            href="https://wa.me/5521964617650"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="bg-primary text-primary-foreground px-5 py-2.5 rounded-md text-sm font-semibold hover:bg-gold-dark transition-colors"
-          >
-            Fale conosco
-          </a>
         </nav>
 
         {/* Mobile Toggle */}
@@ -77,14 +68,6 @@ const Header = () => {
               {link.label}
             </a>
           ))}
-          <a
-            href="https://wa.me/5521964617650"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="block mt-3 bg-primary text-primary-foreground px-5 py-3 rounded-md text-sm font-semibold hover:bg-gold-dark transition-colors text-center"
-          >
-            Fale conosco
-          </a>
         </nav>
       )}
     </header>

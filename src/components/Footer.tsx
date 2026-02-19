@@ -15,7 +15,7 @@ const Footer = () => {
           <div>
             <h3 className="font-display text-xl text-secondary-foreground mb-4">Navegação</h3>
             <ul className="space-y-2">
-              {["Início", "Sobre", "Diferenciais", "História", "Contato"].map((item) => (
+              {["Início", "Sobre", "Diferenciais", "História"].map((item) => (
                 <li key={item}>
                   <a
                     href={`#${item.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")}`}
@@ -29,21 +29,8 @@ const Footer = () => {
           </div>
 
           <div>
-            <h3 className="font-display text-xl text-secondary-foreground mb-4">Contato</h3>
-            <ul className="space-y-2 text-secondary-foreground/60 text-sm">
-              <li>
-                <a href="https://wa.me/5521964617650" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
-                  (21) 96461-7650
-                </a>
-              </li>
-              <li>
-                <a href="mailto:amarelaoconstrucao@gmail.com" className="hover:text-primary transition-colors">
-                  amarelaoconstrucao@gmail.com
-                </a>
-              </li>
-              <li>Campinho, Rio de Janeiro – RJ</li>
-            </ul>
-            <p className="text-secondary-foreground/40 text-xs mt-4">
+            <h3 className="font-display text-xl text-secondary-foreground mb-4">Informações</h3>
+            <p className="text-secondary-foreground/40 text-xs">
               CNPJ: 23.578.635/0001-76
             </p>
           </div>
