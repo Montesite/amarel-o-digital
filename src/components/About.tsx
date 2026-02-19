@@ -10,9 +10,9 @@ const About = () => {
         backgroundImage: `url(${aboutBg})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
-        backgroundAttachment: "fixed",
-      }}
-    >
+        backgroundAttachment: "fixed"
+      }}>
+
       <div className="absolute inset-0 bg-background/90" />
 
       <div className="container-site relative z-10">
@@ -26,7 +26,7 @@ const About = () => {
             Atuamos como um braço de confiança para departamentos de compras e manutenção, simplificando 
             a aquisição de materiais — do operacional básico ao item técnico de difícil acesso.
           </p>
-          <div className="mt-6 bg-primary/10 border-l-4 border-primary rounded-r-lg p-5">
+          <div className="mt-6 border-l-4 border-primary rounded-r-lg p-5 bg-[#ffbf00]">
             <p className="text-foreground text-base md:text-lg leading-relaxed font-semibold italic">
               "Nosso modelo é baseado em um ecossistema de confiança, atendendo exclusivamente clientes 
               da base e novas parcerias via indicação."
@@ -36,37 +36,37 @@ const About = () => {
 
         <div className="grid md:grid-cols-3 gap-8">
           {[
-            {
-              icon: Target,
-              title: "Missão",
-              text: "Simplificar a aquisição de materiais com inteligência, agilidade e confiança, sendo o braço estratégico de nossos parceiros.",
-            },
-            {
-              icon: Eye,
-              title: "Visão",
-              text: "Ser referência em inteligência de suprimentos, reconhecidos pela precisão operacional e excelência no atendimento personalizado.",
-            },
-            {
-              icon: Heart,
-              title: "Valores",
-              text: "Transparência radical nas negociações, rigor com prazos e compromisso com o sucesso operacional do cliente.",
-            },
-          ].map((item) => (
-            <div
-              key={item.title}
-              className="bg-muted/50 backdrop-blur-sm border border-border rounded-lg p-8 text-center hover:shadow-lg transition-shadow"
-            >
+          {
+            icon: Target,
+            title: "Missão",
+            text: "Simplificar a aquisição de materiais com inteligência, agilidade e confiança, sendo o braço estratégico de nossos parceiros."
+          },
+          {
+            icon: Eye,
+            title: "Visão",
+            text: "Ser referência em inteligência de suprimentos, reconhecidos pela precisão operacional e excelência no atendimento personalizado."
+          },
+          {
+            icon: Heart,
+            title: "Valores",
+            text: "Transparência radical nas negociações, rigor com prazos e compromisso com o sucesso operacional do cliente."
+          }].
+          map((item) =>
+          <div
+            key={item.title}
+            className="bg-muted/50 backdrop-blur-sm border border-border rounded-lg p-8 text-center hover:shadow-lg transition-shadow">
+
               <div className="inline-flex items-center justify-center w-14 h-14 bg-primary/10 rounded-lg mb-5">
                 <item.icon className="w-7 h-7 text-primary" strokeWidth={1.5} />
               </div>
               <h3 className="font-display text-2xl text-foreground mb-3">{item.title}</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">{item.text}</p>
             </div>
-          ))}
+          )}
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default About;
