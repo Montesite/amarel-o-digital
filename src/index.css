@@ -131,6 +131,46 @@
     transform: translateY(-6px);
     box-shadow: 0 20px 40px -15px hsl(var(--gold) / 0.2);
   }
+
+  .hover-glow {
+    @apply transition-all duration-300;
+  }
+  .hover-glow:hover {
+    box-shadow: 0 0 25px hsl(var(--gold) / 0.2), 0 0 50px hsl(var(--gold) / 0.08);
+    border-color: hsl(var(--gold) / 0.4);
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(135deg, hsl(var(--gold)) 0%, hsl(45 100% 70%) 50%, hsl(var(--gold-dark)) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .animated-underline {
+    position: relative;
+  }
+  .animated-underline::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: hsl(var(--gold));
+    transition: width 0.4s ease;
+  }
+  .animated-underline:hover::after {
+    width: 100%;
+  }
+
+  .pulse-glow {
+    animation: pulseGlow 2s ease-in-out infinite;
+  }
+
+  .float-animation {
+    animation: float 3s ease-in-out infinite;
+  }
 }
 
 @keyframes shimmer {
@@ -141,6 +181,16 @@
 @keyframes float {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-8px); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 10px hsl(var(--gold) / 0.3), 0 0 20px hsl(var(--gold) / 0.1); }
+  50% { box-shadow: 0 0 20px hsl(var(--gold) / 0.5), 0 0 40px hsl(var(--gold) / 0.2); }
+}
+
+@keyframes slideInLine {
+  from { width: 0; }
+  to { width: 100%; }
 }
 
 html {
