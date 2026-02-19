@@ -25,10 +25,12 @@ const About = () => {
             Atuamos como um braço de confiança para departamentos de compras e manutenção, simplificando 
             a aquisição de materiais — do operacional básico ao item técnico de difícil acesso.
           </p>
-          <p className="text-muted-foreground text-base md:text-lg leading-relaxed mt-4">
-            Nosso modelo é baseado em um ecossistema de confiança, atendendo exclusivamente clientes 
-            da base e novas parcerias via indicação.
-          </p>
+          <div className="mt-6 bg-primary/10 border-l-4 border-primary rounded-r-lg p-5">
+            <p className="text-foreground text-base md:text-lg leading-relaxed font-semibold italic">
+              "Nosso modelo é baseado em um ecossistema de confiança, atendendo exclusivamente clientes 
+              da base e novas parcerias via indicação."
+            </p>
+          </div>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">
