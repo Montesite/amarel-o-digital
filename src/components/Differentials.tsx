@@ -37,6 +37,7 @@ const Differentials = () => {
         backgroundImage: `url(${differentialsBg})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
+        backgroundAttachment: "fixed",
       }}
     >
       <div className="absolute inset-0 bg-secondary/90" />
