@@ -1,4 +1,5 @@
 import { Layers, ShieldCheck, Users, Truck } from "lucide-react";
+import differentialsBg from "@/assets/differentials-bg.jpg";
 
 const differentials = [
   {
@@ -29,8 +30,18 @@ const differentials = [
 
 const Differentials = () => {
   return (
-    <section id="diferenciais" className="section-padding bg-secondary">
-      <div className="container-site">
+    <section
+      id="diferenciais"
+      className="section-padding relative"
+      style={{
+        backgroundImage: `url(${differentialsBg})`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
+    >
+      <div className="absolute inset-0 bg-secondary/90" />
+
+      <div className="container-site relative z-10">
         <div className="text-center mb-16">
           <span className="text-primary font-semibold text-sm tracking-wider uppercase">
             Por que nos escolher
@@ -44,7 +55,7 @@ const Differentials = () => {
           {differentials.map((item, index) => (
             <div
               key={index}
-              className="bg-navy-light/50 border border-secondary-foreground/10 rounded-lg p-6 hover:border-primary/40 transition-all group"
+              className="bg-navy-light/50 backdrop-blur-sm border border-secondary-foreground/10 rounded-lg p-6 hover:border-primary/40 transition-all group"
             >
               <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
                 <item.icon className="w-6 h-6 text-primary" strokeWidth={1.5} />

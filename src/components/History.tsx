@@ -1,7 +1,19 @@
+import historyBg from "@/assets/history-bg.jpg";
+
 const History = () => {
   return (
-    <section id="historia" className="section-padding bg-background">
-      <div className="container-site">
+    <section
+      id="historia"
+      className="section-padding relative"
+      style={{
+        backgroundImage: `url(${historyBg})`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
+    >
+      <div className="absolute inset-0 bg-background/90" />
+
+      <div className="container-site relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div>
             <span className="text-primary font-semibold text-sm tracking-wider uppercase">
@@ -33,7 +45,7 @@ const History = () => {
           </div>
 
           <div className="relative">
-            <div className="bg-secondary rounded-lg p-10 md:p-14">
+            <div className="bg-secondary/80 backdrop-blur-sm rounded-lg p-10 md:p-14">
               <div className="space-y-8">
                 {[
                   { year: "2020", text: "Fundação da empresa durante a pandemia" },
