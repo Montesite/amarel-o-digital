@@ -1,5 +1,6 @@
 import { Layers, ShieldCheck, Users, Truck } from "lucide-react";
 import differentialsBg from "@/assets/differentials-bg.jpg";
+import ScrollReveal from "./ScrollReveal";
 
 const differentials = [
   {
@@ -43,31 +44,32 @@ const Differentials = () => {
       <div className="absolute inset-0 bg-secondary/90" />
 
       <div className="container-site relative z-10">
-        <div className="text-center mb-16">
-          <span className="text-primary font-semibold text-sm tracking-wider uppercase">
-            Por que nos escolher
-          </span>
-          <h2 className="font-display text-4xl md:text-5xl text-secondary-foreground mt-3">
-            Nossos diferenciais
-          </h2>
-        </div>
+        <ScrollReveal>
+          <div className="text-center mb-16">
+            <span className="text-primary font-semibold text-sm tracking-wider uppercase">
+              Por que nos escolher
+            </span>
+            <h2 className="font-display text-4xl md:text-5xl text-secondary-foreground mt-3">
+              Nossos diferenciais
+            </h2>
+          </div>
+        </ScrollReveal>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {differentials.map((item, index) => (
-            <div
-              key={index}
-              className="bg-navy-light/50 backdrop-blur-sm border border-secondary-foreground/10 rounded-lg p-6 hover:border-primary/40 transition-all group"
-            >
-              <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
-                <item.icon className="w-6 h-6 text-primary" strokeWidth={1.5} />
+            <ScrollReveal key={index} delay={index * 0.1}>
+              <div className="bg-navy-light/50 backdrop-blur-sm border border-secondary-foreground/10 rounded-lg p-6 hover-lift hover:border-primary/40 transition-all group h-full">
+                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-5 group-hover:bg-primary/20 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
+                  <item.icon className="w-6 h-6 text-primary" strokeWidth={1.5} />
+                </div>
+                <h3 className="font-display text-xl text-secondary-foreground mb-3">
+                  {item.title}
+                </h3>
+                <p className="text-secondary-foreground/60 text-sm leading-relaxed">
+                  {item.description}
+                </p>
               </div>
-              <h3 className="font-display text-xl text-secondary-foreground mb-3">
-                {item.title}
-              </h3>
-              <p className="text-secondary-foreground/60 text-sm leading-relaxed">
-                {item.description}
-              </p>
-            </div>
+            </ScrollReveal>
           ))}
         </div>
       </div>
