@@ -1,5 +1,6 @@
 import { Layers, ShieldCheck, Users, Truck } from "lucide-react";
 import differentialsBg from "@/assets/differentials-bg.jpg";
+import materialsImg from "@/assets/materials.jpg";
 import ScrollReveal from "./ScrollReveal";
 
 const differentials = [
@@ -77,6 +78,28 @@ const Differentials = () => {
             </ScrollReveal>
           ))}
         </div>
+
+        {/* Materials showcase image */}
+        <ScrollReveal delay={0.3}>
+          <div className="mt-10 sm:mt-14 grid sm:grid-cols-2 gap-4 sm:gap-6 items-center">
+            <div className="overflow-hidden rounded-lg shadow-xl">
+              <img
+                src={materialsImg}
+                alt="Materiais de construção diversos"
+                className="w-full h-48 sm:h-56 md:h-64 object-cover hover:scale-105 transition-transform duration-700"
+              />
+            </div>
+            <div className="flex flex-col justify-center">
+              <h3 className="font-display text-2xl sm:text-3xl text-secondary-foreground mb-3">
+                Variedade que resolve
+              </h3>
+              <p className="text-secondary-foreground/60 text-sm sm:text-base leading-relaxed">
+                De materiais básicos a itens técnicos especializados, nossa curadoria garante que você
+                encontre exatamente o que precisa, sem complicação.
+              </p>
+            </div>
+          </div>
+        </ScrollReveal>
       </div>
     </section>
   );
