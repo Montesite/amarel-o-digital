@@ -1,9 +1,20 @@
 import { Target, Eye, Heart } from "lucide-react";
+import aboutBg from "@/assets/about-bg.jpg";
 
 const About = () => {
   return (
-    <section id="sobre" className="section-padding bg-background">
-      <div className="container-site">
+    <section
+      id="sobre"
+      className="section-padding relative"
+      style={{
+        backgroundImage: `url(${aboutBg})`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
+    >
+      <div className="absolute inset-0 bg-background/90" />
+
+      <div className="container-site relative z-10">
         <div className="max-w-3xl mx-auto text-center mb-16">
           <span className="text-primary font-semibold text-sm tracking-wider uppercase">Quem somos</span>
           <h2 className="font-display text-4xl md:text-5xl text-foreground mt-3 mb-6">
@@ -40,7 +51,7 @@ const About = () => {
           ].map((item) => (
             <div
               key={item.title}
-              className="bg-muted/50 border border-border rounded-lg p-8 text-center hover:shadow-lg transition-shadow"
+              className="bg-muted/50 backdrop-blur-sm border border-border rounded-lg p-8 text-center hover:shadow-lg transition-shadow"
             >
               <div className="inline-flex items-center justify-center w-14 h-14 bg-primary/10 rounded-lg mb-5">
                 <item.icon className="w-7 h-7 text-primary" strokeWidth={1.5} />
