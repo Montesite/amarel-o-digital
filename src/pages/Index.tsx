@@ -3,7 +3,7 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Differentials from "@/components/Differentials";
 import History from "@/components/History";
-import Contact from "@/components/Contact";
+
 import Footer from "@/components/Footer";
 
 const Index = () => {
@@ -15,7 +15,7 @@ const Index = () => {
         <About />
         <Differentials />
         <History />
-        <Contact />
+        
       </main>
       <Footer />
     </>

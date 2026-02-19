@@ -36,16 +36,8 @@ const Hero = () => {
 
           <div className="flex flex-col sm:flex-row gap-4">
             <a
-              href="https://wa.me/5521964617650"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-primary text-primary-foreground px-8 py-4 rounded-md font-semibold text-base hover:bg-gold-dark transition-colors text-center"
-            >
-              Solicitar orçamento
-            </a>
-            <a
               href="#sobre"
-              className="border-2 border-secondary-foreground/30 text-secondary-foreground px-8 py-4 rounded-md font-semibold text-base hover:bg-secondary-foreground/10 transition-colors text-center"
+              className="bg-primary text-primary-foreground px-8 py-4 rounded-md font-semibold text-base hover:bg-gold-dark transition-colors text-center"
             >
               Conheça a empresa
             </a>
