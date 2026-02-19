@@ -4,17 +4,17 @@ const Contact = () => {
   return (
     <section id="contato" className="section-padding bg-muted/30">
       <div className="container-site">
-        <div className="text-center mb-16">
-          <span className="text-primary font-semibold text-sm tracking-wider uppercase">
+        <div className="text-center mb-10 sm:mb-16">
+          <span className="text-primary font-semibold text-xs sm:text-sm tracking-wider uppercase">
             Fale conosco
           </span>
-          <h2 className="font-display text-4xl md:text-5xl text-foreground mt-3">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-foreground mt-2 sm:mt-3">
             Entre em contato
           </h2>
         </div>
 
         <div className="max-w-4xl mx-auto">
-          <div className="grid sm:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
             {[
               {
                 icon: Phone,
@@ -47,36 +47,36 @@ const Contact = () => {
             ].map((item, index) => (
               <div
                 key={index}
-                className="bg-card border border-border rounded-lg p-6 flex gap-4 items-start"
+                className="bg-card border border-border rounded-lg p-4 sm:p-6 flex gap-3 sm:gap-4 items-start"
               >
-                <div className="w-11 h-11 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <item.icon className="w-5 h-5 text-primary" strokeWidth={1.5} />
+                <div className="w-9 h-9 sm:w-11 sm:h-11 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <item.icon className="w-4 h-4 sm:w-5 sm:h-5 text-primary" strokeWidth={1.5} />
                 </div>
-                <div>
-                  <h3 className="font-semibold text-foreground text-sm mb-1">{item.title}</h3>
+                <div className="min-w-0">
+                  <h3 className="font-semibold text-foreground text-xs sm:text-sm mb-1">{item.title}</h3>
                   {item.href ? (
                     <a
                       href={item.href}
                       target={item.external ? "_blank" : undefined}
                       rel={item.external ? "noopener noreferrer" : undefined}
-                      className="text-muted-foreground text-sm hover:text-primary transition-colors"
+                      className="text-muted-foreground text-xs sm:text-sm hover:text-primary transition-colors break-all"
                     >
                       {item.value}
                     </a>
                   ) : (
-                    <p className="text-muted-foreground text-sm">{item.value}</p>
+                    <p className="text-muted-foreground text-xs sm:text-sm">{item.value}</p>
                   )}
                 </div>
               </div>
             ))}
           </div>
 
-          <div className="mt-10 text-center">
+          <div className="mt-8 sm:mt-10 text-center">
             <a
               href="https://wa.me/5521964617650"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-md font-semibold text-base hover:bg-gold-dark transition-colors"
+              className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 sm:px-8 py-3 sm:py-4 rounded-md font-semibold text-sm sm:text-base hover:bg-gold-dark transition-colors w-full sm:w-auto justify-center"
             >
               Falar pelo WhatsApp
             </a>

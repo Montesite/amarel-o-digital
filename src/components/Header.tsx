@@ -19,26 +19,33 @@ const Header = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // Close mobile menu on resize to desktop
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth >= 768) setIsOpen(false);
+    };
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-secondary shadow-lg"
-          : "bg-secondary/95"
+        scrolled ? "bg-secondary shadow-lg" : "bg-secondary/95"
       }`}
     >
-      <div className="container-site flex items-center justify-between h-16 md:h-20 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto flex items-center justify-between h-14 sm:h-16 md:h-20 px-4 sm:px-6 lg:px-8">
         <a href="#inicio" className="flex items-center gap-3">
-          <img src={logo} alt="Amarelão Material de Construção" className="h-10 md:h-12 brightness-0 invert" />
+          <img src={logo} alt="Amarelão Material de Construção" className="h-8 sm:h-10 md:h-12 brightness-0 invert" />
         </a>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8" aria-label="Navegação principal">
-        {navLinks.map((link) => (
+        <nav className="hidden md:flex items-center gap-4 lg:gap-8" aria-label="Navegação principal">
+          {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-secondary-foreground/80 hover:text-primary transition-colors text-sm font-medium tracking-wide uppercase"
+              className="text-secondary-foreground/80 hover:text-primary transition-colors text-xs lg:text-sm font-medium tracking-wide uppercase"
             >
               {link.label}
             </a>
@@ -51,13 +58,13 @@ const Header = () => {
           className="md:hidden text-secondary-foreground p-2"
           aria-label={isOpen ? "Fechar menu" : "Abrir menu"}
         >
-          {isOpen ? <X size={24} /> : <Menu size={24} />}
+          {isOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
       </div>
 
       {/* Mobile Nav */}
       {isOpen && (
-        <nav className="md:hidden bg-secondary border-t border-secondary-foreground/10 px-4 pb-6" aria-label="Navegação móvel">
+        <nav className="md:hidden bg-secondary border-t border-secondary-foreground/10 px-4 pb-4" aria-label="Navegação móvel">
           {navLinks.map((link) => (
             <a
               key={link.href}

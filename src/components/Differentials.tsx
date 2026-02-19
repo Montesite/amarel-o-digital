@@ -38,34 +38,39 @@ const Differentials = () => {
         backgroundImage: `url(${differentialsBg})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
-        backgroundAttachment: "fixed",
       }}
     >
+      <style>{`
+        @media (min-width: 768px) {
+          #diferenciais { background-attachment: fixed; }
+        }
+      `}</style>
+
       <div className="absolute inset-0 bg-secondary/90" />
 
       <div className="container-site relative z-10">
         <ScrollReveal>
-          <div className="text-center mb-16">
-            <span className="text-primary font-semibold text-sm tracking-wider uppercase">
+          <div className="text-center mb-10 sm:mb-16">
+            <span className="text-primary font-semibold text-xs sm:text-sm tracking-wider uppercase">
               Por que nos escolher
             </span>
-            <h2 className="font-display text-4xl md:text-5xl text-secondary-foreground mt-3">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-secondary-foreground mt-2 sm:mt-3">
               Nossos diferenciais
             </h2>
           </div>
         </ScrollReveal>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {differentials.map((item, index) => (
             <ScrollReveal key={index} delay={index * 0.1}>
-              <div className="bg-navy-light/50 backdrop-blur-sm border border-secondary-foreground/10 rounded-lg p-6 hover-lift hover:border-primary/40 transition-all group h-full">
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-5 group-hover:bg-primary/20 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
-                  <item.icon className="w-6 h-6 text-primary" strokeWidth={1.5} />
+              <div className="bg-navy-light/50 backdrop-blur-sm border border-secondary-foreground/10 rounded-lg p-5 sm:p-6 hover-lift hover:border-primary/40 transition-all group h-full">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4 sm:mb-5 group-hover:bg-primary/20 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
+                  <item.icon className="w-5 h-5 sm:w-6 sm:h-6 text-primary" strokeWidth={1.5} />
                 </div>
-                <h3 className="font-display text-xl text-secondary-foreground mb-3">
+                <h3 className="font-display text-lg sm:text-xl text-secondary-foreground mb-2 sm:mb-3">
                   {item.title}
                 </h3>
-                <p className="text-secondary-foreground/60 text-sm leading-relaxed">
+                <p className="text-secondary-foreground/60 text-xs sm:text-sm leading-relaxed">
                   {item.description}
                 </p>
               </div>
