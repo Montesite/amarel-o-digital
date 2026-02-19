@@ -89,15 +89,18 @@ const History = () => {
                     { year: "2022", text: "Transição para inteligência em suprimentos" },
                     { year: "Hoje", text: "Referência em revenda estratégica multimarcas" },
                   ].map((item, index) => (
-                    <div key={index} className="flex gap-3 sm:gap-5 group hover:translate-x-1 sm:hover:translate-x-2 transition-transform duration-300">
-                      <div className="flex-shrink-0">
-                        <span className="font-display text-xl sm:text-2xl text-primary">{item.year}</span>
+                    <ScrollReveal key={index} delay={index * 0.15} direction="right">
+                      <div className="flex gap-3 sm:gap-5 group hover:translate-x-1 sm:hover:translate-x-2 transition-transform duration-300 relative">
+                        <div className="flex-shrink-0">
+                          <div className="w-3 h-3 rounded-full bg-primary pulse-glow absolute -left-1.5 top-2" />
+                          <span className="font-display text-xl sm:text-2xl text-primary ml-4">{item.year}</span>
+                        </div>
+                        <div className="pt-1">
+                          <div className="w-6 sm:w-8 h-px bg-primary/40 mb-2 sm:mb-3 group-hover:w-10 sm:group-hover:w-12 group-hover:bg-primary transition-all duration-300" />
+                          <p className="text-secondary-foreground/70 text-xs sm:text-sm">{item.text}</p>
+                        </div>
                       </div>
-                      <div className="pt-1">
-                        <div className="w-6 sm:w-8 h-px bg-primary/40 mb-2 sm:mb-3 group-hover:w-10 sm:group-hover:w-12 group-hover:bg-primary transition-all duration-300" />
-                        <p className="text-secondary-foreground/70 text-xs sm:text-sm">{item.text}</p>
-                      </div>
-                    </div>
+                    </ScrollReveal>
                   ))}
                 </div>
               </div>

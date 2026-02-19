@@ -19,7 +19,7 @@ const Footer = () => {
                 <li key={item}>
                   <a
                     href={`#${item.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")}`}
-                    className="text-secondary-foreground/60 text-xs sm:text-sm hover:text-primary transition-colors"
+                    className="text-secondary-foreground/60 text-xs sm:text-sm hover:text-primary transition-colors animated-underline"
                   >
                     {item}
                   </a>
