@@ -1,0 +1,66 @@
+import { Layers, ShieldCheck, Users, Truck } from "lucide-react";
+
+const differentials = [
+  {
+    icon: Layers,
+    title: "Versatilidade estratégica",
+    description:
+      "Atendemos desde material de construção e elétrica até mobiliário e eletrodomésticos. Resolvemos a demanda focando na solução, independente da categoria do produto.",
+  },
+  {
+    icon: ShieldCheck,
+    title: 'Confiabilidade "erro zero"',
+    description:
+      "Fomos moldados pela precisão operacional. Nossa cultura permite que o gestor delegue a compra com a certeza da entrega, focando apenas em sua atividade principal.",
+  },
+  {
+    icon: Users,
+    title: "Atendimento private",
+    description:
+      "Oferecemos um relacionamento próximo e humanizado, com feedback em tempo real e agilidade que grandes distribuidores não conseguem praticar.",
+  },
+  {
+    icon: Truck,
+    title: "Agilidade logística",
+    description:
+      "Possuímos um fluxo operacional otimizado que reduz etapas burocráticas, garantindo que o material chegue ao destino com rapidez e em condições comerciais competitivas.",
+  },
+];
+
+const Differentials = () => {
+  return (
+    <section id="diferenciais" className="section-padding bg-secondary">
+      <div className="container-site">
+        <div className="text-center mb-16">
+          <span className="text-primary font-semibold text-sm tracking-wider uppercase">
+            Por que nos escolher
+          </span>
+          <h2 className="font-display text-4xl md:text-5xl text-secondary-foreground mt-3">
+            Nossos diferenciais
+          </h2>
+        </div>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {differentials.map((item, index) => (
+            <div
+              key={index}
+              className="bg-navy-light/50 border border-secondary-foreground/10 rounded-lg p-6 hover:border-primary/40 transition-all group"
+            >
+              <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
+                <item.icon className="w-6 h-6 text-primary" strokeWidth={1.5} />
+              </div>
+              <h3 className="font-display text-xl text-secondary-foreground mb-3">
+                {item.title}
+              </h3>
+              <p className="text-secondary-foreground/60 text-sm leading-relaxed">
+                {item.description}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Differentials;
