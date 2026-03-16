@@ -4,9 +4,9 @@ import logo from "@/assets/logo.png";
 
 const navLinks = [
   { label: "Início", href: "#inicio" },
-  { label: "Sobre", href: "#sobre" },
-  { label: "Diferenciais", href: "#diferenciais" },
-  { label: "História", href: "#historia" },
+  { label: "Quem somos", href: "#sobre" },
+  { label: "O que fazemos", href: "#diferenciais" },
+  { label: "Como trabalhamos", href: "#historia" },
 ];
 
 const Header = () => {
@@ -19,7 +19,6 @@ const Header = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Close mobile menu on resize to desktop
   useEffect(() => {
     const handleResize = () => {
       if (window.innerWidth >= 768) setIsOpen(false);
@@ -39,7 +38,6 @@ const Header = () => {
           <img src={logo} alt="Amarelão Material de Construção" className="h-8 sm:h-10 md:h-12 brightness-0 invert" />
         </a>
 
-        {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-4 lg:gap-8" aria-label="Navegação principal">
           {navLinks.map((link) => (
             <a
@@ -52,7 +50,6 @@ const Header = () => {
           ))}
         </nav>
 
-        {/* Mobile Toggle */}
         <button
           onClick={() => setIsOpen(!isOpen)}
           className="md:hidden text-secondary-foreground p-2"
@@ -62,7 +59,6 @@ const Header = () => {
         </button>
       </div>
 
-      {/* Mobile Nav */}
       {isOpen && (
         <nav className="md:hidden bg-secondary border-t border-secondary-foreground/10 px-4 pb-4" aria-label="Navegação móvel">
           {navLinks.map((link) => (

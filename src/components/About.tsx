@@ -26,19 +26,30 @@ const About = () => {
           <div className="max-w-3xl mx-auto text-center mb-10 sm:mb-16">
             <span className="text-primary font-semibold text-xs sm:text-sm tracking-wider uppercase">Quem somos</span>
             <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-foreground mt-2 sm:mt-3 mb-4 sm:mb-6">
-              Sobre o Amarelão
+              Amarelão: onde a sua lista de compras vira solução.
             </h2>
             <p className="text-muted-foreground text-sm sm:text-base md:text-lg leading-relaxed">
-              O Amarelão é uma empresa de inteligência em suprimentos e revenda estratégica multimarcas.
-              Atuamos como um braço de confiança para departamentos de compras e manutenção, simplificando
-              a aquisição de materiais — do operacional básico ao item técnico de difícil acesso.
+              O Amarelão é o parceiro que resolve a lista de compras da sua empresa. Atuamos como um braço direito
+              para setores de compras e manutenção, cuidando de tudo: desde o material de construção básico até
+              equipamentos técnicos e mobiliário. Se a sua operação precisa de um item, nós encontramos o fornecedor,
+              negociamos o melhor custo e garantimos a entrega.
             </p>
-            <div className="mt-4 sm:mt-6 border-l-4 border-primary rounded-r-lg p-4 sm:p-5 glow-gold bg-[#ffbf00]">
+          </div>
+        </ScrollReveal>
+
+        <ScrollReveal delay={0.2}>
+          <div className="max-w-3xl mx-auto mb-10 sm:mb-16">
+            <div className="border-l-4 border-primary rounded-r-lg p-4 sm:p-5 glow-gold bg-[#ffbf00]">
               <p className="text-foreground text-sm sm:text-base md:text-lg leading-relaxed font-semibold italic">
-                "Nosso modelo é baseado em um ecossistema de confiança, atendendo exclusivamente clientes
-                da base e novas parcerias via indicação."
+                "O Amarelão nasceu em 2020 como uma loja física de material de construção. No dia a dia, percebemos
+                que nossos clientes — como shoppings, escolas e empresas de engenharia — precisavam de algo mais do
+                que um balcão de vendas: precisavam de um parceiro que corresse atrás do que fosse necessário para a
+                operação não parar."
               </p>
             </div>
+            <p className="text-muted-foreground text-sm sm:text-base md:text-lg leading-relaxed mt-4 sm:mt-6 text-center">
+              Hoje, evoluímos. Deixamos de ser apenas uma loja para ser o braço direito do seu setor de compras e manutenção.
+            </p>
           </div>
         </ScrollReveal>
 
