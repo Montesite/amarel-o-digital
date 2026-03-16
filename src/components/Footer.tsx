@@ -8,20 +8,25 @@ const Footer = () => {
           <div>
             <img src={logo} alt="Amarelão Material de Construção" className="h-8 sm:h-10 brightness-0 invert mb-3 sm:mb-4" />
             <p className="text-secondary-foreground/60 text-xs sm:text-sm leading-relaxed">
-              A certeza da entrega, a parceria da confiança. Inteligência em suprimentos e revenda estratégica multimarcas.
+              A certeza da entrega, a parceria da confiança. O parceiro que resolve sua lista de compras, da emergência ao planejado.
             </p>
           </div>
 
           <div>
             <h3 className="font-display text-lg sm:text-xl text-secondary-foreground mb-3 sm:mb-4">Navegação</h3>
             <ul className="space-y-2">
-              {["Início", "Sobre", "Diferenciais", "História"].map((item) => (
-                <li key={item}>
+              {[
+                { label: "Início", href: "#inicio" },
+                { label: "Quem somos", href: "#sobre" },
+                { label: "O que fazemos", href: "#diferenciais" },
+                { label: "Como trabalhamos", href: "#historia" },
+              ].map((item) => (
+                <li key={item.href}>
                   <a
-                    href={`#${item.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")}`}
+                    href={item.href}
                     className="text-secondary-foreground/60 text-xs sm:text-sm hover:text-primary transition-colors animated-underline"
                   >
-                    {item}
+                    {item.label}
                   </a>
                 </li>
               ))}

@@ -1,31 +1,31 @@
-import { Layers, ShieldCheck, Users, Truck } from "lucide-react";
+import { Search, Zap, Truck, Handshake } from "lucide-react";
 import differentialsBg from "@/assets/differentials-bg.jpg";
 import ScrollReveal from "./ScrollReveal";
 
 const differentials = [
   {
-    icon: Layers,
-    title: "Versatilidade estratégica",
+    icon: Search,
+    title: "Busca especializada",
     description:
-      "Atendemos desde material de construção e elétrica até mobiliário e eletrodomésticos. Resolvemos a demanda focando na solução, independente da categoria do produto.",
+      "Você nos passa a demanda e nós acionamos nossa rede de fornecedores para encontrar exatamente o que você precisa.",
   },
   {
-    icon: ShieldCheck,
-    title: 'Confiabilidade "erro zero"',
+    icon: Zap,
+    title: "Agilidade em emergências",
     description:
-      "Fomos moldados pela precisão operacional. Nossa cultura permite que o gestor delegue a compra com a certeza da entrega, focando apenas em sua atividade principal.",
-  },
-  {
-    icon: Users,
-    title: "Atendimento private",
-    description:
-      "Oferecemos um relacionamento próximo e humanizado, com feedback em tempo real e agilidade que grandes distribuidores não conseguem praticar.",
+      'Somos conhecidos por "não falhar". Se um fornecedor te deixou na mão ou surgiu uma urgência na manutenção, nós entramos para resolver.',
   },
   {
     icon: Truck,
-    title: "Agilidade logística",
+    title: "Logística eficiente",
     description:
-      "Possuímos um fluxo operacional otimizado que reduz etapas burocráticas, garantindo que o material chegue ao destino com rapidez e em condições comerciais competitivas.",
+      "Cuidamos para que o material chegue no prazo combinado, direto na sua obra ou empresa.",
+  },
+  {
+    icon: Handshake,
+    title: "Parceria e preço justo",
+    description:
+      "Trabalhamos com margens claras e flexibilidade no pagamento, buscando sempre cobrir orçamentos para viabilizar o seu negócio sem abrir mão da qualidade.",
   },
 ];
 
@@ -50,14 +50,18 @@ const Differentials = () => {
 
       <div className="container-site relative z-10">
         <ScrollReveal>
-          <div className="text-center mb-10 sm:mb-16">
+          <div className="text-center mb-4 sm:mb-6">
             <span className="text-primary font-semibold text-xs sm:text-sm tracking-wider uppercase">
-              Por que nos escolher
+              O que nós fazemos
             </span>
             <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-secondary-foreground mt-2 sm:mt-3">
-              Nossos diferenciais
+              Nós não focamos em um único tipo de produto, mas na sua necessidade.
             </h2>
           </div>
+          <p className="text-secondary-foreground/70 text-sm sm:text-base md:text-lg text-center max-w-3xl mx-auto mb-10 sm:mb-16 leading-relaxed">
+            Se você precisa de material bruto de construção, elétrica, hidráulica, móveis de escritório ou
+            eletrodomésticos, nós cuidamos de tudo.
+          </p>
         </ScrollReveal>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">

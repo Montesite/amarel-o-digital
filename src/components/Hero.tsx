@@ -12,7 +12,6 @@ const Hero = () => {
         backgroundPosition: "center",
       }}
     >
-      {/* Parallax only on desktop - fixed doesn't work well on mobile */}
       <style>{`
         @media (min-width: 768px) {
           #inicio { background-attachment: fixed; }
@@ -30,7 +29,7 @@ const Hero = () => {
             className="inline-block bg-primary px-3 sm:px-4 py-1 sm:py-1.5 rounded-sm mb-4 sm:mb-6"
           >
             <span className="text-primary-foreground text-xs sm:text-sm font-semibold tracking-wider uppercase">
-              Inteligência em suprimentos
+              Seu parceiro estratégico
             </span>
           </motion.div>
 
@@ -49,8 +48,17 @@ const Hero = () => {
             transition={{ duration: 0.7, delay: 0.4 }}
             className="font-display text-xl sm:text-2xl md:text-3xl lg:text-4xl text-primary leading-tight mb-4 sm:mb-6"
           >
-            Seu braço de confiança em materiais de construção e suprimentos estratégicos
+            Materiais de construção, eletro, móveis e tudo o que sua operação precisar.
           </motion.h2>
+
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.5 }}
+            className="text-secondary-foreground/80 text-sm sm:text-base md:text-lg max-w-xl mb-3 sm:mb-4 leading-relaxed font-medium"
+          >
+            O parceiro que resolve sua lista de compras, da emergência ao planejado.
+          </motion.p>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -58,7 +66,7 @@ const Hero = () => {
             transition={{ duration: 0.7, delay: 0.6 }}
             className="text-secondary-foreground/70 text-sm sm:text-base md:text-lg max-w-xl mb-8 sm:mb-10 leading-relaxed"
           >
-            A certeza da entrega, a parceria da confiança. Revenda estratégica multimarcas com atendimento exclusivo e personalizado para o seu negócio.
+            A certeza da entrega, a parceria da confiança. Compre com atendimento exclusivo e personalizado para o seu negócio.
           </motion.p>
 
           <motion.div
